@@ -1,0 +1,223 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Bank.Api</name>
+    </assembly>
+    <members>
+        <member name="M:Bank.Api.Controllers.Accounts.AccountController.Create(Bank.Application.Contracts.Dtos.Accounts.AccountCreateDto)">
+            <summary>
+            Hesap ekleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Accounts.AccountController.Update(System.Int32,Bank.Application.Contracts.Dtos.Accounts.AccountUpdateDto)">
+            <summary>
+            Id ile hesap güncelleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Accounts.AccountController.Delete(System.Int32)">
+            <summary>
+            Id ile hesap silme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Accounts.AccountController.GetList">
+            <summary>
+            Tüm hesapları listeleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Accounts.AccountController.GetById(System.Int32)">
+            <summary>
+            Id ile hesap listeleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.AuditLogs.AuditLogController.GetList">
+            <summary>
+            Tüm logları listeleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.BankTransactions.DepositController.Deposit(Bank.Application.Contracts.Dtos.BankTransactions.DepositCreateDto)">
+            <summary>
+            Hesaba para yatırır.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.BankTransactions.Expenses.ExpenseController.Expense(Bank.Application.Contracts.Dtos.BankTransactions.Expenses.ExpenseCreateDto)">
+            <summary>
+            Hesap veya kredi kartından harcama yapar.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.BankTransactions.Payments.PaymentController.Payment(Bank.Application.Contracts.Dtos.BankTransactions.Payments.PaymentCreateDto)">
+            <summary>
+            Kredi kartı borcunu ibandan öder.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.BankTransactions.Transfers.TransferController.Transfer(Bank.Application.Contracts.Dtos.BankTransactions.Transfers.TransferCreateDto)">
+            <summary>
+            Iban'lar arası para transferi yapar.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.BankTransactions.Withdraws.WithdrawController.Withdraw(Bank.Application.Contracts.Dtos.BankTransactions.Withdraws.WithdrawCreateDto)">
+            <summary>
+            Hesaptan para çeker.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Cards.CardController.Create(Bank.Application.Contracts.Dtos.Cards.CardCreateDto)">
+            <summary>
+            Kart ekleme işlemini gerçekleştirir.
+            Kredi kartı(id:2) eklerken, account_id null girilir.
+            Hesap kartı(id:) eklerken, account_id'ye değer girilir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Cards.CardController.Update(System.Int32,Bank.Application.Contracts.Dtos.Cards.CardUpdateDto)">
+            <summary>
+            Id ile kart güncelleme işlemini gerçekleştirir.
+            Hesap kartı için kredi kartı alanlarını null yapınız.
+            Balance hesap kartında bakiye, kredi kartında kullanılabilir limit olarak tanımlanmaktadır.
+            Bu sebeple kredi kartında balance'a değer girmeyiniz.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Cards.CardController.Delete(System.Int32)">
+            <summary>
+            Id ile kart silme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Cards.CardController.GetList">
+            <summary>
+            Tüm kartları listeleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Cards.CardController.GetById(System.Int32)">
+            <summary>
+            Id ile müşteri listeleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.CardTypes.CardTypeController.GetById(System.Int32)">
+            <summary>
+            Id ile kart tipi listeleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.CardTypes.CardTypeController.Create(Bank.Application.Contracts.Dtos.CardTypes.CardTypeCreateDto)">
+            <summary>
+            Kart tipi ekleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.CardTypes.CardTypeController.Update(System.Int32,Bank.Application.Contracts.Dtos.CardTypes.CardTypeUpdateDto)">
+            <summary>
+            Id ile kart tipi güncelleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.CardTypes.CardTypeController.GetList">
+            <summary>
+            Tüm kart tiplerini listeleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.CardTypes.CardTypeController.Delete(System.Int32)">
+            <summary>
+            Kart tipi silme(hard delete) işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Customers.CustomerController.GetList">
+            <summary>
+            Tüm müşterileri listeleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Customers.CustomerController.GetById(System.Int32)">
+            <summary>
+            Id ile müşteri listeleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Customers.CustomerController.Create(Bank.Application.Contracts.Dtos.Customers.CustomerCreateDto)">
+            <summary>
+            Müşteri ekleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Customers.CustomerController.Update(System.Int32,Bank.Application.Contracts.Dtos.Customers.CustomerUpdateDto)">
+            <summary>
+            Id ile müşteri güncelleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Customers.CustomerController.Delete(System.Int32)">
+            <summary>
+            Id ile müşteri silme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.OperationTypes.OperationTypeController.GetById(System.Int32)">
+            <summary>
+            Id ile operasyon tipi listeleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.OperationTypes.OperationTypeController.Create(Bank.Application.Contracts.Dtos.OperationTypes.OperationTypeCreateDto)">
+            <summary>
+            Operasyon tipi ekleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.OperationTypes.OperationTypeController.Update(System.Int32,Bank.Application.Contracts.Dtos.OperationTypes.OperationTypeUpdateDto)">
+            <summary>
+            Id ile operasyon tipi güncelleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.OperationTypes.OperationTypeController.Delete(System.Int32)">
+            <summary>
+            Id ile operasyon tipi silme(hard delete) işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.OperationTypes.OperationTypeController.GetList">
+            <summary>
+            Tüm operasyon tiplerini listeleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Statuses.StatusController.GetById(System.Int32)">
+            <summary>
+            Id ile işlem tipi listeleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Statuses.StatusController.Create(Bank.Application.Contracts.Dtos.Stasuses.StatusCreateDto)">
+            <summary>
+            Durum ekleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Statuses.StatusController.Update(System.Int32,Bank.Application.Contracts.Dtos.Stasuses.StatusUpdateDto)">
+            <summary>
+            Id ile durum güncelleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Statuses.StatusController.Delete(System.Int32)">
+            <summary>
+            Id ile durum silme(hard delete) işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Statuses.StatusController.GetList">
+            <summary>
+            Tüm durum listeleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.Transactions.TransactionController.GetList">
+            <summary>
+            Tüm işlemleri listeleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.TransactionTypes.TransactionTypeController.GetById(System.Int32)">
+            <summary>
+            Id ile işlem tipi listeleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.TransactionTypes.TransactionTypeController.Create(Bank.Application.Contracts.Dtos.TransactionTypes.TransactionTypeCreateDto)">
+            <summary>
+            İşlem tipi ekleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.TransactionTypes.TransactionTypeController.Update(System.Int32,Bank.Application.Contracts.Dtos.TransactionTypes.TransactionTypeUpdateDto)">
+            <summary>
+            Id ile işlem tipi güncelleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.TransactionTypes.TransactionTypeController.Delete(System.Int32)">
+            <summary>
+            Id ile işlem tipi silme(hard delete) işlemini gerçekleştirir.
+            </summary>
+        </member>
+        <member name="M:Bank.Api.Controllers.TransactionTypes.TransactionTypeController.GetList">
+            <summary>
+            Tüm işlem tiplerini listeleme işlemini gerçekleştirir.
+            </summary>
+        </member>
+    </members>
+</doc>

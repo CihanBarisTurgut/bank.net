@@ -1,0 +1,6 @@
+@Bank.Api_HostAddress = http://localhost:5119
+
+GET {{Bank.Api_HostAddress}}/bankapi/
+Accept: application/json
+
+###

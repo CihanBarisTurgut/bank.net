@@ -1,0 +1,17 @@
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\bin\Debug\net9.0\Bank.Application.Contracts.deps.json
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\bin\Debug\net9.0\Bank.Application.Contracts.dll
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\bin\Debug\net9.0\Bank.Application.Contracts.pdb
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\bin\Debug\net9.0\Bank.Domain.dll
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\bin\Debug\net9.0\Bank.Domain.pdb
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\obj\Debug\net9.0\Bank.Application.Contracts.csproj.AssemblyReference.cache
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\obj\Debug\net9.0\Bank.Application.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\obj\Debug\net9.0\Bank.Application.Contracts.AssemblyInfoInputs.cache
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\obj\Debug\net9.0\Bank.Application.Contracts.AssemblyInfo.cs
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\obj\Debug\net9.0\Bank.Application.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\obj\Debug\net9.0\Bank.App.A118BEED.Up2Date
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\obj\Debug\net9.0\Bank.Application.Contracts.dll
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\obj\Debug\net9.0\refint\Bank.Application.Contracts.dll
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\obj\Debug\net9.0\Bank.Application.Contracts.pdb
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\obj\Debug\net9.0\ref\Bank.Application.Contracts.dll
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\bin\Debug\net9.0\Bank.Application.Contracts.runtimeconfig.json
+C:\Users\AC\RiderProjects\Bank\Bank.Application.Contracts\obj\Debug\net9.0\Bank.Application.Contracts.genruntimeconfig.cache

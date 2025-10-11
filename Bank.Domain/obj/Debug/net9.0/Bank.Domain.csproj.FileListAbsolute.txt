@@ -1,0 +1,14 @@
+C:\Users\AC\RiderProjects\Bank\Bank.Domain\bin\Debug\net9.0\Bank.Domain.deps.json
+C:\Users\AC\RiderProjects\Bank\Bank.Domain\bin\Debug\net9.0\Bank.Domain.dll
+C:\Users\AC\RiderProjects\Bank\Bank.Domain\bin\Debug\net9.0\Bank.Domain.pdb
+C:\Users\AC\RiderProjects\Bank\Bank.Domain\obj\Debug\net9.0\Bank.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AC\RiderProjects\Bank\Bank.Domain\obj\Debug\net9.0\Bank.Domain.AssemblyInfoInputs.cache
+C:\Users\AC\RiderProjects\Bank\Bank.Domain\obj\Debug\net9.0\Bank.Domain.AssemblyInfo.cs
+C:\Users\AC\RiderProjects\Bank\Bank.Domain\obj\Debug\net9.0\Bank.Domain.csproj.CoreCompileInputs.cache
+C:\Users\AC\RiderProjects\Bank\Bank.Domain\obj\Debug\net9.0\Bank.Domain.dll
+C:\Users\AC\RiderProjects\Bank\Bank.Domain\obj\Debug\net9.0\refint\Bank.Domain.dll
+C:\Users\AC\RiderProjects\Bank\Bank.Domain\obj\Debug\net9.0\Bank.Domain.pdb
+C:\Users\AC\RiderProjects\Bank\Bank.Domain\obj\Debug\net9.0\ref\Bank.Domain.dll
+C:\Users\AC\RiderProjects\Bank\Bank.Domain\bin\Debug\net9.0\Bank.Domain.runtimeconfig.json
+C:\Users\AC\RiderProjects\Bank\Bank.Domain\obj\Debug\net9.0\Bank.Domain.csproj.AssemblyReference.cache
+C:\Users\AC\RiderProjects\Bank\Bank.Domain\obj\Debug\net9.0\Bank.Domain.genruntimeconfig.cache
